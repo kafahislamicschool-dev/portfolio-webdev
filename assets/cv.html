@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Riva Imanudin — CV Web Developer & System Integration</title>
+<style>
+@font-face{font-family:'Geist';src:url('../fonts/Geist-400.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Geist';src:url('../fonts/Geist-500.woff2') format('woff2');font-weight:500}
+@font-face{font-family:'Geist';src:url('../fonts/Geist-600.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'Geist';src:url('../fonts/Geist-700.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'Geist';src:url('../fonts/Geist-800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Geist';src:url('../fonts/Geist-900.woff2') format('woff2');font-weight:900}
+@font-face{font-family:'GeistMono';src:url('../fonts/GeistMono-400.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'GeistMono';src:url('../fonts/GeistMono-500.woff2') format('woff2');font-weight:500}
+@font-face{font-family:'GeistMono';src:url('../fonts/GeistMono-600.woff2') format('woff2');font-weight:600}
+
+:root{
+  --accent:#ff8a1e;
+  --accent-deep:#c25f00;
+  --ink:#0a0a0a;
+  --bg:#f7f5f2;
+  --card:#ffffff;
+  --muted:#6b6f76;
+  --line:#e4e1dc;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Geist',sans-serif;background:var(--bg);color:var(--ink);font-size:10.5px;line-height:1.5}
+.page{width:210mm;min-height:297mm;margin:0 auto;background:var(--card);padding:16mm 14mm;position:relative}
+.mono{font-family:'GeistMono',monospace}
+
+/* ---------- header ---------- */
+.kicker{font-family:'GeistMono';font-weight:600;font-size:9px;letter-spacing:3px;color:var(--accent-deep);text-transform:uppercase}
+h1.name{font-weight:900;font-size:44px;line-height:1.02;letter-spacing:-1.5px;margin:6px 0 4px}
+h1.name span{color:var(--accent)}
+.sub{font-size:11px;color:var(--muted);font-weight:500}
+.contact-row{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-family:'GeistMono';font-size:8.5px;color:var(--muted)}
+.contact-row b{color:var(--ink);font-weight:500}
+
+/* ---------- section ---------- */
+.sec{margin-top:14px}
+.sec-h{display:flex;align-items:baseline;gap:8px;border-bottom:2px solid var(--ink);padding-bottom:4px;margin-bottom:10px}
+.sec-h .num{font-family:'GeistMono';font-weight:600;color:var(--accent);font-size:10px}
+.sec-h h2{font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase}
+
+/* ---------- layout two col ---------- */
+.cols{display:grid;grid-template-columns:1fr 58mm;gap:10mm}
+
+/* ---------- profile ---------- */
+.profile p{font-size:10.5px;color:#333}
+
+/* ---------- experience ---------- */
+.job{margin-bottom:10px}
+.job-top{display:flex;justify-content:space-between;align-items:baseline}
+.job-top h3{font-size:11.5px;font-weight:700}
+.when{font-family:'GeistMono';font-size:8.5px;color:var(--accent-deep);font-weight:500;white-space:nowrap}
+.co{font-size:9.5px;color:var(--muted);margin-bottom:3px}
+.job ul{margin-left:14px}
+.job li{margin-bottom:2px}
+.job li b{font-weight:600}
+
+/* ---------- sidebar ---------- */
+.aside-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:8px}
+.aside-card h4{font-family:'GeistMono';font-size:8px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent-deep);margin-bottom:6px}
+.kv{display:grid;grid-template-columns:16mm 1fr;gap:3px 6px;font-size:9px}
+.kv .k{font-family:'GeistMono';font-size:7.5px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;padding-top:1px}
+.hl-grid{display:grid;grid-template-columns:auto 1fr;gap:6px;align-items:baseline}
+.hl-grid b{font-size:13px;font-weight:800;color:var(--accent)}
+.hl-grid span{font-size:8.5px;color:#333}
+
+/* ---------- tags ---------- */
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.tag{font-family:'GeistMono';font-size:7.5px;border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:2px 7px;color:#444}
+
+/* ---------- projects ---------- */
+.proj{border:1px solid var(--line);border-radius:8px;padding:9px 11px;margin-bottom:8px;background:var(--card)}
+.proj.first{border-left:3px solid var(--accent)}
+.proj-cat{display:flex;justify-content:space-between;font-family:'GeistMono';font-size:8px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent-deep)}
+.proj h3{font-size:11px;font-weight:700;margin:2px 0 1px}
+.proj .client{font-size:9px;color:var(--muted)}
+.proj p{font-size:9.5px;color:#333;margin-top:2px}
+
+/* ---------- skills ---------- */
+.skill2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.skill2 h4{font-size:10px;font-weight:700;margin-bottom:1px}
+.skill2 p{font-size:9px;color:#444}
+
+/* ---------- certifications ---------- */
+.cert{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed var(--line);padding:4px 0}
+.cert h4{font-size:10px;font-weight:600}
+.cert .iss{font-size:8.5px;color:var(--muted)}
+.cert .yr{font-family:'GeistMono';font-size:8.5px;color:var(--accent-deep)}
+.cert .badge{font-family:'GeistMono';font-size:7px;letter-spacing:1px;color:var(--accent-deep);border:1px solid var(--accent);border-radius:99px;padding:1px 6px}
+
+/* ---------- open to ---------- */
+.open-to{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 8px}
+.open-to .chip{font-family:'GeistMono';font-size:8.5px;background:var(--accent);color:#fff;border-radius:99px;padding:4px 10px;font-weight:500}
+
+/* ---------- footer ---------- */
+.foot{margin-top:14px;border-top:2px solid var(--ink);padding-top:6px;display:flex;justify-content:space-between;font-family:'GeistMono';font-size:7.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.qr-box{display:flex;gap:10px;align-items:center;background:var(--ink);color:#eee;border-radius:10px;padding:10px 12px;margin-top:10px}
+.qr-box img{width:26mm;height:26mm;border-radius:6px;background:#fff}
+.qr-box p{font-size:8.5px;color:#ccc;line-height:1.55}
+.qr-box b{color:#fff}
+
+@media print{ body{background:#fff} .page{box-shadow:none} }
+@page{size:A4;margin:0}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="kicker">Web Developer · System Integration Engineer</div>
+  <h1 class="name">Riva<br>Imanudin<span>.</span></h1>
+  <div class="sub">Aplikasi Web · REST API · Middleware · Server Produksi</div>
+  <div class="contact-row">
+    <span><b>0878-0117-7413</b></span>
+    <span><b>rifaimanudin@gmail.com</b></span>
+    <span><b>Cempaka Putih, Jakarta Pusat</b></span>
+    <span><b>linkedin.com/in/rivaimanudin</b></span>
+    <span><b>rivaimanudin.vercel.app</b></span>
+  </div>
+
+  <!-- 01 PROFILE + SIDEBAR -->
+  <div class="sec">
+    <div class="cols">
+      <div class="profile">
+        <div class="sec-h"><span class="num">01</span><h2>Profil</h2></div>
+        <p>Web Developer dengan pengalaman lebih dari 5 tahun di dunia IT — membangun aplikasi web dan sistem ERP yang dipakai operasional harian, mengembangkan REST API dan middleware, serta menangani server Linux produksi. Spesialisasi pada pengembangan full-stack (Laravel) dan integrasi sistem end-to-end: dari database, API, payment gateway, hingga perangkat hardware. Terbiasa membawa sistem dari desain, development, deployment, sampai maintenance di produksi.</p>
+      </div>
+      <div>
+        <div class="aside-card">
+          <h4>Stack &amp; Tools</h4>
+          <div class="kv">
+            <span class="k">Bahasa</span><span>PHP · JavaScript · Python · SQL</span>
+            <span class="k">Framework</span><span>Laravel · Blade</span>
+            <span class="k">Database</span><span>MySQL · PostgreSQL · Redis</span>
+            <span class="k">Server</span><span>Debian · Nginx · Git · MQTT</span>
+          </div>
+        </div>
+        <div class="aside-card">
+          <h4>Sorotan</h4>
+          <div class="hl-grid"><b>5+</b><span>Tahun pengalaman teknis</span></div>
+          <div class="hl-grid"><b>4</b><span>Cabang sekolah memakai sistem buatan sendiri</span></div>
+          <div class="hl-grid"><b>Prod</b><span>Sistem berjalan di server produksi</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 02 EXPERIENCE -->
+  <div class="sec">
+    <div class="sec-h"><span class="num">02</span><h2>Pengalaman</h2></div>
+    <div class="cols">
+      <div>
+        <div class="job">
+          <div class="job-top"><h3>Lead Full-Stack Developer</h3><span class="when">2026 — Sekarang</span></div>
+          <div class="co">Kaffah Islamic School · Freelance</div>
+          <ul>
+            <li><b>Pengembangan ERP:</b> memimpin pengembangan sistem sekolah multi-cabang — akademik, keuangan, koperasi, SPMB, dan kantin cashless.</li>
+            <li><b>Deployment:</b> mengelola server Linux produksi — deployment aplikasi, monitoring service, dan backup.</li>
+            <li><b>Integrasi:</b> payment gateway dan perangkat RFID/NFC ke sistem akademik dan keuangan.</li>
+            <li><b>Reliability:</b> menangani gangguan sistem produksi sampai tuntas, dari sisi aplikasi sampai server.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-top"><h3>IT Engineer — System Integration</h3><span class="when">2025 — 2026</span></div>
+          <div class="co">PT Global Trend Asia</div>
+          <ul>
+            <li><b>Web Development:</b> mengembangkan aplikasi demo UHF RFID berbasis web untuk technical demonstration dan Proof of Concept ke client.</li>
+            <li><b>System Integration:</b> mengintegrasikan perangkat RFID dengan middleware dan aplikasi backend melalui REST API dan MQTT.</li>
+            <li><b>Middleware:</b> membangun normalisasi data multi-reader menjadi payload JSON siap konsumsi aplikasi client.</li>
+            <li><b>Pre-Sales Support:</b> menangani POC, demo teknis, dan dokumentasi implementasi.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-top"><h3>IT Support Specialist — Web Dev</h3><span class="when">2024 — 2025</span></div>
+          <div class="co">PT Wahana Datarindo Sempurna</div>
+          <ul>
+            <li><b>Web Development:</b> mengembangkan aplikasi G-Service berbasis Laravel untuk digitalisasi warranty, repair tracking, dan administrasi after-sales.</li>
+            <li><b>Proses Digital:</b> menggantikan proses manual Excel menjadi sistem terintegrasi — garansi, RMA, quotation, billing, PO, delivery note.</li>
+            <li><b>IT Support:</b> instalasi, konfigurasi, dan troubleshooting perangkat secara on-site maupun remote.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-top"><h3>IT Helpdesk &amp; Network Maintenance</h3><span class="when">2016 — 2018</span></div>
+          <div class="co">Sekolah · 4 Cabang</div>
+          <ul>
+            <li>Menangani tiket helpdesk dan pemeliharaan jaringan untuk operasional empat cabang sekolah.</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div class="aside-card">
+          <h4>Pendidikan</h4>
+          <div class="kv">
+            <span class="k">2024—2025</span><span>Universitas Terbuka · Semester 2 (tidak dilanjutkan) · IPK 3.06</span>
+          </div>
+        </div>
+        <div class="aside-card">
+          <h4>Bahasa</h4>
+          <div class="kv">
+            <span class="k">Indonesia</span><span>Native</span>
+            <span class="k">Inggris</span><span>Pasif (membaca &amp; menyimak)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 03 PROJECTS -->
+  <div class="sec">
+    <div class="sec-h"><span class="num">03</span><h2>Proyek Pilihan</h2></div>
+
+    <div class="proj first">
+      <div class="proj-cat"><span>Web Development · ERP</span><span>2026</span></div>
+      <h3>KaffahEdu Core ERP</h3>
+      <p>Sistem ERP sekolah yang mencakup akademik, administrasi, keuangan, dan operasional. Menangani deployment server Linux, integrasi payment gateway, serta implementasi RFID/NFC Smart Canteen untuk operasional empat cabang sekolah.</p>
+      <div class="tags"><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Linux</span><span class="tag">RFID/NFC</span><span class="tag">Payment Gateway</span></div>
+    </div>
+
+    <div class="proj">
+      <div class="proj-cat"><span>Middleware &amp; API Integration</span><span>2025 — 2026</span></div>
+      <h3>RFID Middleware &amp; Demo Application</h3>
+      <p>Membangun middleware normalisasi data multi-reader (Impinj R700, Chainway) menjadi payload JSON via MQTT dan REST API, serta aplikasi demo UHF RFID berbasis web untuk kebutuhan POC dan technical demonstration ke client.</p>
+      <div class="tags"><span class="tag">MQTT</span><span class="tag">REST API</span><span class="tag">Redis</span><span class="tag">Node.js</span><span class="tag">Impinj R700</span></div>
+    </div>
+
+    <div class="proj">
+      <div class="proj-cat"><span>Web Development · Service Management</span><span>2025</span></div>
+      <h3>G-Service Enterprise</h3>
+      <p>Sistem after-sales berbasis Laravel yang menggantikan proses manual Excel: pengelolaan garansi, tracking perbaikan, RMA, serta pembuatan dokumen quotation, billing, purchase order, dan delivery note.</p>
+      <div class="tags"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">RMA</span></div>
+    </div>
+
+    <div class="proj">
+      <div class="proj-cat"><span>System Integration · Solution Design</span><span>2025 — 2026</span></div>
+      <h3>ABL ShipGuard — PT Asian Bulk Logistics</h3>
+      <p>Merancang solusi People Tracking berbasis BLE dan Asset Tracking berbasis RFID, termasuk workflow matching untuk validasi pergerakan personel dan aset, sampai mendapat persetujuan klien hingga tahap survei lapangan.</p>
+      <div class="tags"><span class="tag">BLE</span><span class="tag">RFID</span><span class="tag">Solution Design</span></div>
+    </div>
+  </div>
+
+  <!-- 04 SKILLS -->
+  <div class="sec">
+    <div class="sec-h"><span class="num">04</span><h2>Keahlian Teknis</h2></div>
+    <div class="skill2">
+      <div><h4>Web Development</h4><p>PHP (Laravel) · JavaScript · Blade · HTML/CSS responsive · REST API design &amp; konsumsi · autentikasi &amp; otorisasi</p></div>
+      <div><h4>Database</h4><p>MySQL · PostgreSQL · desain relasional · migrasi &amp; optimasi query · Redis cache/queue</p></div>
+      <div><h4>System Integration</h4><p>Middleware · MQTT · webhook · payment gateway · integrasi hardware ke backend · POC &amp; dokumentasi</p></div>
+      <div><h4>Server &amp; DevOps</h4><p>Debian · Nginx/reverse proxy · SSL &amp; domain · deployment · monitoring service · backup &amp; recovery</p></div>
+    </div>
+  </div>
+
+  <!-- 05 CERTS -->
+  <div class="sec">
+    <div class="sec-h"><span class="num">05</span><h2>Sertifikasi</h2></div>
+    <div class="cert"><div><h4>Relational Database (V8)</h4><span class="iss">freeCodeCamp · 300 jam · SQL, PostgreSQL, Bash</span></div><span class="badge">VERIFIED</span></div>
+    <div class="cert"><div><h4>Responsive Web Design</h4><span class="iss">freeCodeCamp · 300 jam · HTML, CSS, Accessibility</span></div><span class="badge">VERIFIED</span></div>
+    <div class="cert"><div><h4>Certified Web Design &amp; Architecture</h4><span class="iss">Sekolah.mu</span><span class="yr">2020 · SKL-68044</span></div></div>
+    <div class="cert"><div><h4>Offensive Security &amp; Traffic Analysis</h4><span class="iss">Hack The Box Academy · Top 5%</span><span class="yr">2023</span></div></div>
+    <div class="cert"><div><h4>Technical Accreditation in Mobility &amp; Scanning</h4><span class="iss">Honeywell</span><span class="yr">2024</span></div></div>
+    <div class="cert"><div><h4>Network Security Associate (NSE 1–3)</h4><span class="iss">Fortinet</span><span class="yr">2023</span></div></div>
+  </div>
+
+  <!-- OPEN TO -->
+  <div class="sec">
+    <div class="sec-h"><span class="num">06</span><h2>Terbuka Untuk</h2></div>
+    <div class="open-to">
+      <span class="chip">Web Developer</span>
+      <span class="chip">Full-Stack Developer</span>
+      <span class="chip">Backend Developer</span>
+      <span class="chip">System Integration Engineer</span>
+    </div>
+    <p style="font-size:9.5px;color:#444">Berdomisili di Cempaka Putih, Jakarta Pusat. Siap bekerja on-site maupun remote — membangun aplikasi web, REST API, integrasi antar sistem, dan menangani server produksi sampai tuntas.</p>
+    <div class="qr-box">
+      <img src="qr.png" alt="QR portofolio">
+      <p><b>Scan untuk lihat portofolio &amp; studi kasus.</b><br>Arsitektur sistem, proyek, dan riwayat kerja lengkap tersedia di web. Terbuka untuk posisi Web Developer, Full-Stack, Backend, dan System Integration.</p>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>Riva Imanudin — Curriculum Vitae</span>
+    <span>Web Developer · System Integration</span>
+    <span>Diperbarui Desember 2026</span>
+  </div>
+</div>
+</body>
+</html>
