@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" id="htmlroot">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,35 +32,39 @@
     <nav class="pillnav" id="pillnav" aria-label="Navigasi utama">
       <a href="#top" class="on">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21H3z"/></svg>
-        Beranda
+        <span class="i-id">Beranda</span><span class="i-en">Home</span>
       </a>
       <a href="#about">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.4-3.8 4.2-5.6 7.5-5.6s6.1 1.8 7.5 5.6"/></svg>
-        Tentang
+        <span class="i-id">Tentang</span><span class="i-en">About</span>
       </a>
       <a href="#experience">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20h18M6 20V10m6 10V4m6 16v-7"/></svg>
-        Pengalaman
+        <span class="i-id">Pengalaman</span><span class="i-en">Experience</span>
       </a>
       <a href="#skills">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3 2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg>
-        Keahlian
+        <span class="i-id">Keahlian</span><span class="i-en">Skills</span>
       </a>
       <a href="#work">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-        Proyek
+        <span class="i-id">Proyek</span><span class="i-en">Projects</span>
       </a>
       <a href="#credentials">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="5"/><path d="m8.5 13.5-2 7 5.5-3 5.5 3-2-7"/></svg>
-        Sertifikat
+        <span class="i-id">Sertifikat</span><span class="i-en">Certificates</span>
       </a>
       <a href="#contact">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
-        Kontak
+        <span class="i-id">Kontak</span><span class="i-en">Contact</span>
       </a>
     </nav>
 
-    <a href="https://wa.me/6287801177413" class="cta" target="_blank" rel="noopener">Hubungi Saya</a>
+    <div class="lang-sw" id="langsw" role="group" aria-label="Pilih bahasa">
+      <button class="lang-btn on" data-lang="id" aria-label="Bahasa Indonesia"><span class="fl">🇮🇩</span><span class="lc">ID</span></button>
+      <button class="lang-btn" data-lang="en" aria-label="English"><span class="fl">🇬🇧</span><span class="lc">EN</span></button>
+    </div>
+    <a href="https://wa.me/6287801177413" class="cta" target="_blank" rel="noopener"><span class="i-id">Hubungi Saya</span><span class="i-en">Contact Me</span></a>
     <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -72,53 +76,59 @@
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-copy">
-        <div class="tagline rise" style="--d:.05s">Riva Imanudin · Cempaka Putih, Jakarta Pusat</div>
+        <div class="tagline rise" style="--d:.05s">Riva Imanudin · <span class="i-id">Cempaka Putih, Jakarta Pusat</span><span class="i-en">Cempaka Putih, Central Jakarta, Indonesia</span></div>
 
         <h1 class="rise" style="--d:.12s">
-          Membangun aplikasi bisnis,<br>
+          <span class="i-id">Membangun aplikasi bisnis,<br>
           backend &amp; integrasi —<br>
-          dari development sampai <span class="lime">production</span>.
+          dari development sampai <span class="lime">production</span>.</span>
+          <span class="i-en">Building business applications,<br>
+          backend &amp; integrations —<br>
+          from development to <span class="lime">production</span>.</span>
         </h1>
 
         <p class="lead rise" style="--d:.2s">
-          Berfokus pada <b>Laravel &amp; PHP</b>, <b>REST API</b>, arsitektur database,
+          <span class="i-id">Berfokus pada <b>Laravel &amp; PHP</b>, <b>REST API</b>, arsitektur database,
           <b>payment gateway</b>, serta integrasi hardware dan sistem eksternal. Terbiasa menangani
-          proses pengembangan, deployment, hingga <b>maintenance aplikasi di lingkungan operasional nyata</b>.
+          proses pengembangan, deployment, hingga <b>maintenance aplikasi di lingkungan operasional nyata</b>.</span>
+          <span class="i-en">Focused on <b>Laravel &amp; PHP</b>, <b>REST APIs</b>, database architecture,
+          <b>payment gateways</b>, and hardware &amp; external system integration. Experienced in handling
+          development, deployment, and <b>maintenance of applications in real operational environments</b>.</span>
         </p>
 
         <div class="hero-actions rise" style="--d:.28s">
           <a href="#work" class="btn btn-solid">
-            Lihat Proyek
+            <span class="i-id">Lihat Proyek</span><span class="i-en">View Projects</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a href="#credentials" class="btn btn-ghost">Lihat Sertifikasi</a>
+          <a href="#credentials" class="btn btn-ghost"><span class="i-id">Lihat Sertifikasi</span><span class="i-en">View Certifications</span></a>
         </div>
 
         <div class="stats rise" style="--d:.36s">
           <div class="stat">
             <b>5+</b>
-            <span>Tahun pengalaman teknis</span>
+            <span class="i-id">Tahun pengalaman teknis</span><span class="i-en">Years of technical experience</span>
           </div>
           <div class="stat">
             <b>8</b>
-            <span>Sertifikat &amp; Pelatihan</span>
+            <span class="i-id">Sertifikat &amp; Pelatihan</span><span class="i-en">Certificates &amp; Trainings</span>
           </div>
           <div class="stat">
             <b>Multi</b>
-            <span>Modul School Management System</span>
+            <span class="i-id">Modul School Management System</span><span class="i-en">Module School Management System</span>
           </div>
         </div>
       </div>
 
       <div class="portrait rise" style="--d:.18s">
         <img src="assets/hero.jpg" alt="Riva Imanudin" width="510" height="637">
-        <div class="badge"><span class="dot-live"></span> Berbasis di Jakarta Pusat</div>
+        <div class="badge"><span class="dot-live"></span> <span class="i-id">Berbasis di Jakarta Pusat</span><span class="i-en">Based in Jakarta, Indonesia</span></div>
       </div>
     </div>
 
     <div class="scroll-hint rise" style="--d:.44s">
       <span class="bar"></span>
-      Gulir ke bawah
+      <span class="i-id">Gulir ke bawah</span><span class="i-en">Scroll down</span>
     </div>
   </div>
 </section>
@@ -154,33 +164,42 @@
   <div class="wrap">
 
     <div class="shead rv">
-      <div class="eyebrow"><span class="num">01</span> Tentang Saya</div>
-      <h2>Web Developer &amp; System Integration Engineer<span>berbasis di Jakarta Pusat.</span></h2>
+      <div class="eyebrow"><span class="num">01</span> <span class="i-id">Tentang Saya</span><span class="i-en">About Me</span></div>
+      <h2>Web Developer &amp; System Integration Engineer<span class="i-id">berbasis di Jakarta Pusat.</span><span class="i-en">based in Jakarta, Indonesia.</span></h2>
     </div>
 
     <div class="about-grid">
       <div class="about-copy rv">
-        <p class="hl">Saya adalah IT professional dengan pengalaman di bidang <b>Web Development</b> dan <b>System Integration</b>, dengan fokus pada pengembangan aplikasi bisnis berbasis Laravel dan PHP.</p>
+        <p class="hl"><span class="i-id">Saya adalah IT professional dengan pengalaman di bidang <b>Web Development</b> dan <b>System Integration</b>, dengan fokus pada pengembangan aplikasi bisnis berbasis Laravel dan PHP.</span><span class="i-en">I am an IT professional with experience in <b>Web Development</b> and <b>System Integration</b>, focusing on business application development with Laravel and PHP.</span></p>
         <p>
-          Saya berpengalaman membangun sistem operasional yang mencakup pengelolaan data,
+          <span class="i-id">Saya berpengalaman membangun sistem operasional yang mencakup pengelolaan data,
           <b>workflow bisnis</b>, <b>database</b>, <b>REST API</b>, serta integrasi layanan
-          eksternal seperti <b>payment gateway</b> dan perangkat <b>RFID/NFC</b>.
+          eksternal seperti <b>payment gateway</b> dan perangkat <b>RFID/NFC</b>.</span>
+          <span class="i-en">I have experience building operational systems covering data management,
+          <b>business workflows</b>, <b>databases</b>, <b>REST APIs</b>, and external service
+          integrations such as <b>payment gateways</b> and <b>RFID/NFC</b> devices.</span>
         </p>
         <p>
-          Dalam pengembangan aplikasi, saya terlibat mulai dari <b>analisis kebutuhan</b>,
+          <span class="i-id">Dalam pengembangan aplikasi, saya terlibat mulai dari <b>analisis kebutuhan</b>,
           perancangan database, <b>backend development</b>, integrasi sistem, hingga
-          <b>deployment dan maintenance</b> pada server Linux.
+          <b>deployment dan maintenance</b> pada server Linux.</span>
+          <span class="i-en">In application development, I am involved from <b>requirements analysis</b>,
+          database design, <b>backend development</b>, and system integration through to
+          <b>deployment and maintenance</b> on Linux servers.</span>
         </p>
         <p>
-          Pengalaman di bidang IT Support, perangkat enterprise, dan infrastruktur jaringan
+          <span class="i-id">Pengalaman di bidang IT Support, perangkat enterprise, dan infrastruktur jaringan
           juga memberikan pemahaman menyeluruh mengenai bagaimana aplikasi berinteraksi
-          dengan perangkat keras, jaringan, dan lingkungan operasional pengguna.
+          dengan perangkat keras, jaringan, dan lingkungan operasional pengguna.</span>
+          <span class="i-en">Experience in IT Support, enterprise devices, and network infrastructure
+          also provides a holistic understanding of how applications interact with
+          hardware, networks, and users' operational environments.</span>
         </p>
-        <p class="hl">Saya tertarik mengembangkan solusi teknologi yang tidak hanya berfungsi secara teknis, tetapi juga mampu menyelesaikan kebutuhan bisnis dan operasional secara nyata.</p>
+        <p class="hl"><span class="i-id">Saya tertarik mengembangkan solusi teknologi yang tidak hanya berfungsi secara teknis, tetapi juga mampu menyelesaikan kebutuhan bisnis dan operasional secara nyata.</span><span class="i-en">I am passionate about building technology solutions that not only work technically, but also solve real business and operational needs.</span></p>
 
         <div class="hero-actions" style="margin-top:30px">
           <a href="assets/cv-riva-webdev.pdf" class="btn btn-solid" download>
-            Unduh CV
+            <span class="i-id">Unduh CV</span><span class="i-en">Download CV</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
           </a>
           <a href="https://linkedin.com/in/rivaimanudin" class="btn btn-ghost" target="_blank" rel="noopener">@rivaimanudin</a>
@@ -213,8 +232,10 @@
 <section class="sec-sm" id="experience">
   <div class="wrap">
     <div class="shead rv">
-      <div class="eyebrow"><span class="num">02</span> Perjalanan Karier</div>
-      <h2>Jejak Profesional<span>IT Infrastructure, Technical Support, System Integration &amp; Application Development.</span></h2>
+      <div class="eyebrow"><span class="num">02</span> <span class="i-id">Perjalanan Karier</span><span class="i-en">Career Journey</span></div>
+      <h2><span class="i-id">Jejak Profesional</span><span class="i-en">Professional Journey</span><span>IT Infrastructure, Technical Support, System Integration &amp; Application Development.</span></h2>
+      <p class="i-id" style="max-width:680px;color:var(--muted);margin-top:-6px">Pengalaman dalam IT Infrastructure, Technical Support, System Integration, dan Application Development — dengan fokus pada implementasi solusi teknologi untuk kebutuhan operasional bisnis.</p>
+      <p class="i-en" style="max-width:680px;color:var(--muted);margin-top:-6px">Experience in IT Infrastructure, Technical Support, System Integration, and Application Development — focused on implementing technology solutions for business operational needs.</p>
       <p style="max-width:680px;color:var(--muted);margin-top:-6px">Pengalaman dalam IT Infrastructure, Technical Support, System Integration, dan Application Development — dengan fokus pada implementasi solusi teknologi untuk kebutuhan operasional bisnis.</p>
     </div>
 
@@ -225,13 +246,13 @@
           <h3>Lead Full-Stack Developer</h3>
           <div class="when">2026 — Sekarang</div>
         </div>
-        <div class="co">Kaffah Islamic School · Project-Based / Freelance</div>
+        <div class="co">Kaffah Islamic School · <span class="i-id">Project-Based / Freelance</span><span class="i-en">Project-Based / Freelance</span></div>
         <ul>
-          <li>Mengembangkan ekosistem aplikasi sekolah terintegrasi yang mencakup administrasi dan keuangan (TU), e-Raport, SPMB, POS kantin, koperasi, dan manajemen aset.</li>
-          <li>Merancang arsitektur aplikasi, database, backend, serta business logic untuk mendukung proses operasional sekolah.</li>
-          <li>Mengintegrasikan payment gateway dan perangkat NFC untuk mendukung transaksi digital pada sistem kantin.</li>
-          <li>Mengelola infrastruktur server Linux, deployment aplikasi, monitoring layanan, dan backup.</li>
-          <li>Menangani troubleshooting serta pemeliharaan sistem produksi dari sisi aplikasi, database, hingga infrastruktur server.</li>
+          <li><span class="i-id">Mengembangkan ekosistem aplikasi sekolah terintegrasi yang mencakup administrasi dan keuangan (TU), e-Raport, SPMB, POS kantin, koperasi, dan manajemen aset.</span><span class="i-en">Developing an integrated school application ecosystem covering administration &amp; finance, e-Raport, student admission, canteen POS, cooperative, and asset management.</span></li>
+          <li><span class="i-id">Merancang arsitektur aplikasi, database, backend, serta business logic untuk mendukung proses operasional sekolah.</span><span class="i-en">Designing application architecture, databases, backend, and business logic to support school operations.</span></li>
+          <li><span class="i-id">Mengintegrasikan payment gateway dan perangkat NFC untuk mendukung transaksi digital pada sistem kantin.</span><span class="i-en">Integrating payment gateway and NFC devices to support digital transactions in the canteen system.</span></li>
+          <li><span class="i-id">Mengelola infrastruktur server Linux, deployment aplikasi, monitoring layanan, dan backup.</span><span class="i-en">Managing Linux server infrastructure, application deployment, service monitoring, and backups.</span></li>
+          <li><span class="i-id">Menangani troubleshooting serta pemeliharaan sistem produksi dari sisi aplikasi, database, hingga infrastruktur server.</span><span class="i-en">Handling troubleshooting and production system maintenance from application and database to server infrastructure.</span></li>
         </ul>
       </article>
 
@@ -240,12 +261,12 @@
           <h3>Freelance Software Developer</h3>
           <div class="when">2026 — Sekarang · Project-Based</div>
         </div>
-        <div class="co">Kamar Teknologi Indonesia</div>
+        <div class="co">Kamar Teknologi Indonesia · <span class="i-id">Project-Based</span><span class="i-en">Project-Based</span></div>
         <ul>
-          <li>Berkolaborasi dalam pengembangan aplikasi web berbasis Laravel/PHP sesuai kebutuhan proyek.</li>
-          <li>Menangani pengembangan backend, database, business logic, serta workflow aplikasi.</li>
-          <li>Mengimplementasikan REST API, integrasi sistem, pengujian aplikasi, dan debugging.</li>
-          <li>Mendukung implementasi teknis aplikasi berdasarkan kebutuhan dan ruang lingkup proyek.</li>
+          <li><span class="i-id">Berkolaborasi dalam pengembangan aplikasi web berbasis Laravel/PHP sesuai kebutuhan proyek.</span><span class="i-en">Collaborating on Laravel/PHP web application development per project requirements.</span></li>
+          <li><span class="i-id">Menangani pengembangan backend, database, business logic, serta workflow aplikasi.</span><span class="i-en">Handling backend, database, business logic, and application workflow development.</span></li>
+          <li><span class="i-id">Mengimplementasikan REST API, integrasi sistem, pengujian aplikasi, dan debugging.</span><span class="i-en">Implementing REST APIs, system integration, application testing, and debugging.</span></li>
+          <li><span class="i-id">Mendukung implementasi teknis aplikasi berdasarkan kebutuhan dan ruang lingkup proyek.</span><span class="i-en">Supporting technical implementation based on project requirements and scope.</span></li>
         </ul>
       </article>
 
@@ -256,12 +277,12 @@
         </div>
         <div class="co">PT Global Trend Asia</div>
         <ul>
-          <li>Melakukan implementasi solusi Auto-ID dan RFID, mulai dari survei kebutuhan, perancangan sistem, konfigurasi perangkat, hingga deployment.</li>
-          <li>Mengintegrasikan perangkat UHF RFID fixed reader dan handheld reader (Impinj R700, Chainway) dengan middleware dan aplikasi client.</li>
-          <li>Mengembangkan middleware RFID untuk pemrosesan dan normalisasi data multi-reader melalui MQTT menjadi payload JSON yang dapat dikonsumsi aplikasi client melalui REST API.</li>
-          <li>Mengembangkan aplikasi demo berbasis web untuk kebutuhan technical demonstration dan Proof of Concept (POC).</li>
-          <li>Menangani troubleshooting dan technical support L2/L3 pada perangkat RFID, jaringan, middleware, serta integrasi sistem.</li>
-          <li>Mendukung technical demonstration, POC, dan dokumentasi implementasi untuk kebutuhan client.</li>
+          <li><span class="i-id">Melakukan implementasi solusi Auto-ID dan RFID, mulai dari survei kebutuhan, perancangan sistem, konfigurasi perangkat, hingga deployment.</span><span class="i-en">Implementing Auto-ID and RFID solutions from requirement surveys and system design to device configuration and deployment.</span></li>
+          <li><span class="i-id">Mengintegrasikan perangkat UHF RFID fixed reader dan handheld reader (Impinj R700, Chainway) dengan middleware dan aplikasi client.</span><span class="i-en">Integrating UHF RFID fixed and handheld readers (Impinj R700, Chainway) with middleware and client applications.</span></li>
+          <li><span class="i-id">Mengembangkan middleware RFID untuk pemrosesan dan normalisasi data multi-reader melalui MQTT menjadi payload JSON yang dapat dikonsumsi aplikasi client melalui REST API.</span><span class="i-en">Developing RFID middleware to process and normalize multi-reader data over MQTT into JSON payloads consumable by client applications via REST API.</span></li>
+          <li><span class="i-id">Mengembangkan aplikasi demo berbasis web untuk kebutuhan technical demonstration dan Proof of Concept (POC).</span><span class="i-en">Developing web-based demo applications for technical demonstrations and Proof of Concept (POC).</span></li>
+          <li><span class="i-id">Menangani troubleshooting dan technical support L2/L3 pada perangkat RFID, jaringan, middleware, serta integrasi sistem.</span><span class="i-en">Handling L2/L3 troubleshooting and technical support for RFID devices, networks, middleware, and system integration.</span></li>
+          <li><span class="i-id">Mendukung technical demonstration, POC, dan dokumentasi implementasi untuk kebutuhan client.</span><span class="i-en">Supporting technical demonstrations, POCs, and implementation documentation for client needs.</span></li>
         </ul>
       </article>
 
@@ -272,10 +293,10 @@
         </div>
         <div class="co">PT Wahana Datarindo Sempurna</div>
         <ul>
-          <li>Mengembangkan aplikasi G-Service berbasis Laravel untuk digitalisasi proses warranty, repair tracking, dan administrasi after-sales.</li>
-          <li>Mengubah proses administrasi manual berbasis Excel menjadi sistem terintegrasi yang mencakup warranty, RMA, quotation, billing, purchase order, dan delivery note.</li>
-          <li>Melakukan pemeriksaan unit, validasi garansi, serta koordinasi proses RMA dengan principal dan service center.</li>
-          <li>Menangani perangkat Auto-ID dari berbagai brand, termasuk Honeywell, Zebra, Urovo, Newland, dan iData.</li>
+          <li><span class="i-id">Mengembangkan aplikasi G-Service berbasis Laravel untuk digitalisasi proses warranty, repair tracking, dan administrasi after-sales.</span><span class="i-en">Developing the G-Service Laravel application to digitalize warranty, repair tracking, and after-sales administration.</span></li>
+          <li><span class="i-id">Mengubah proses administrasi manual berbasis Excel menjadi sistem terintegrasi yang mencakup warranty, RMA, quotation, billing, purchase order, dan delivery note.</span><span class="i-en">Transforming manual Excel-based administration into an integrated system covering warranty, RMA, quotation, billing, purchase order, and delivery note.</span></li>
+          <li><span class="i-id">Melakukan pemeriksaan unit, validasi garansi, serta koordinasi proses RMA dengan principal dan service center.</span><span class="i-en">Performing unit inspection, warranty validation, and RMA coordination with principals and service centers.</span></li>
+          <li><span class="i-id">Menangani perangkat Auto-ID dari berbagai brand, termasuk Honeywell, Zebra, Urovo, Newland, dan iData.</span><span class="i-en">Handling Auto-ID devices from various brands including Honeywell, Zebra, Urovo, Newland, and iData.</span></li>
         </ul>
       </article>
 
@@ -286,9 +307,9 @@
         </div>
         <div class="co">PT Wahana Datarindo Sempurna</div>
         <ul>
-          <li>Menangani instalasi, konfigurasi, pemeliharaan, dan troubleshooting perangkat komputer, printer, serta perangkat Auto-ID.</li>
-          <li>Memberikan dukungan teknis on-site maupun remote untuk scanner, industrial printer, PDA, dan POS.</li>
-          <li>Menangani permasalahan perangkat keras, perangkat lunak, dan konektivitas jaringan untuk mendukung operasional pengguna.</li>
+          <li><span class="i-id">Menangani instalasi, konfigurasi, pemeliharaan, dan troubleshooting perangkat komputer, printer, serta perangkat Auto-ID.</span><span class="i-en">Handling installation, configuration, maintenance, and troubleshooting of computers, printers, and Auto-ID devices.</span></li>
+          <li><span class="i-id">Memberikan dukungan teknis on-site maupun remote untuk scanner, industrial printer, PDA, dan POS.</span><span class="i-en">Providing on-site and remote technical support for scanners, industrial printers, PDAs, and POS.</span></li>
+          <li><span class="i-id">Menangani permasalahan perangkat keras, perangkat lunak, dan konektivitas jaringan untuk mendukung operasional pengguna.</span><span class="i-en">Resolving hardware, software, and network connectivity issues to support user operations.</span></li>
         </ul>
       </article>
 
@@ -299,8 +320,8 @@
         </div>
         <div class="co">Helpdesk &amp; Network Maintenance</div>
         <ul>
-          <li>Menangani permintaan bantuan teknis (helpdesk), pemeliharaan komputer, dan troubleshooting perangkat pengguna.</li>
-          <li>Mendukung operasional jaringan dan infrastruktur IT.</li>
+          <li><span class="i-id">Menangani permintaan bantuan teknis (helpdesk), pemeliharaan komputer, dan troubleshooting perangkat pengguna.</span><span class="i-en">Handling helpdesk requests, computer maintenance, and user device troubleshooting.</span></li>
+          <li><span class="i-id">Mendukung operasional jaringan dan infrastruktur IT.</span><span class="i-en">Supporting network operations and IT infrastructure.</span></li>
         </ul>
       </article>
 
@@ -312,8 +333,8 @@
 <section class="sec-sm" id="skills">
   <div class="wrap">
     <div class="shead rv">
-      <div class="eyebrow"><span class="num">03</span> Keahlian Teknis</div>
-      <h2>Technical Expertise<span>berorientasi kebutuhan developer production.</span></h2>
+      <div class="eyebrow"><span class="num">03</span> <span class="i-id">Keahlian Teknis</span><span class="i-en">Technical Skills</span></div>
+      <h2>Technical Expertise<span class="i-id">berorientasi kebutuhan developer production.</span><span class="i-en">aligned with production developer needs.</span></h2>
     </div>
 
     <div class="skill-grid">
@@ -322,7 +343,7 @@
           <span class="sk-ic">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 4l-2 16"/></svg>
           </span>
-          <h4>Backend Development</h4>
+          <h4><span class="i-id">Backend Development</span><span class="i-en">Backend Development</span></h4>
         </div>
         <ul>
           <li>PHP &amp; Laravel Application Development</li>
@@ -337,7 +358,7 @@
           <span class="sk-ic">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
           </span>
-          <h4>Frontend Development</h4>
+          <h4><span class="i-id">Frontend Development</span><span class="i-en">Frontend Development</span></h4>
         </div>
         <ul>
           <li>HTML, CSS &amp; JavaScript</li>
@@ -351,7 +372,7 @@
           <span class="sk-ic">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5V18c0 1.7 3.6 3 8 3s8-1.3 8-3V5.5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
           </span>
-          <h4>Database &amp; Data Management</h4>
+          <h4><span class="i-id">Database &amp; Data Management</span><span class="i-en">Database &amp; Data Management</span></h4>
         </div>
         <ul>
           <li>MySQL &amp; MariaDB · PostgreSQL</li>
@@ -366,7 +387,7 @@
           <span class="sk-ic">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6.5v5c0 5 3.4 8.4 8 9.5 4.6-1.1 8-4.5 8-9.5v-5z"/><path d="m9 12 2 2 4-4"/></svg>
           </span>
-          <h4>System Integration</h4>
+          <h4><span class="i-id">System Integration</span><span class="i-en">System Integration</span></h4>
         </div>
         <ul>
           <li>REST API &amp; Third-Party Integration</li>
@@ -381,7 +402,7 @@
           <span class="sk-ic">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m8 9 3 3-3 3M14 15h3"/></svg>
           </span>
-          <h4>Infrastructure &amp; Deployment</h4>
+          <h4><span class="i-id">Infrastructure &amp; Deployment</span><span class="i-en">Infrastructure &amp; Deployment</span></h4>
         </div>
         <ul>
           <li>Linux Server Administration (Debian)</li>
@@ -396,7 +417,7 @@
           <span class="sk-ic">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>
           </span>
-          <h4>IT &amp; Enterprise Systems</h4>
+          <h4><span class="i-id">IT &amp; Enterprise Systems</span><span class="i-en">IT &amp; Enterprise Systems</span></h4>
         </div>
         <ul>
           <li>TCP/IP &amp; Network Troubleshooting</li>
@@ -413,8 +434,8 @@
 <section class="sec" id="work">
   <div class="wrap">
     <div class="shead rv">
-      <div class="eyebrow"><span class="num">04</span> Karya Pilihan</div>
-      <h2>Proyek Web Development, ERP<span>&amp; System Integration.</span></h2>
+      <div class="eyebrow"><span class="num">04</span> <span class="i-id">Karya Pilihan</span><span class="i-en">Selected Work</span></div>
+      <h2><span class="i-id">Proyek Web Development, ERP</span><span class="i-en">Web Development, ERP</span><span>&amp; System Integration.</span></h2>
       <p>Proyek yang saya kerjakan di lingkungan perusahaan — dari ERP sekolah multi-cabang hingga sistem yang mengubah performa divisi — dan proyek yang saya bangun sendiri dari nol, ujung ke ujung.</p>
     </div>
 
@@ -430,11 +451,11 @@
         <div class="proj-media"><span class="open-hint">Detail ↗</span><img src="assets/kaffah.jpg" alt="Integrated School Management System — Kaffah Islamic School" loading="lazy"></div>
         <div class="proj-body">
           <div class="proj-tags">
-            <span class="ptag">Integrated School Management System</span>
+            <span class="ptag"><span class="i-id">Sistem Manajemen Sekolah Terintegrasi</span><span class="i-en">Integrated School Management System</span></span>
             <span class="ptag year">2026 · Kaffah Islamic School</span>
           </div>
           <h3>Integrated School Management System — Kaffah Islamic School</h3>
-          <p>Ekosistem aplikasi terintegrasi untuk administrasi, keuangan, akademik, dan operasional sekolah — dengan integrasi <b>payment gateway</b> dan <b>NFC</b>.<span class="more-dots">…</span></p>
+          <p><span class="i-id">Ekosistem aplikasi terintegrasi untuk administrasi, keuangan, akademik, dan operasional sekolah — dengan integrasi <b>payment gateway</b> dan <b>NFC</b>.</span><span class="i-en">Integrated application ecosystem for school administration, finance, academics, and operations — with <b>payment gateway</b> and <b>NFC</b> integration.</span><span class="more-dots">…</span></p>
           <div class="proj-tags">
             <span class="ptag">Laravel</span><span class="ptag">PHP</span><span class="ptag">MariaDB</span><span class="ptag">Payment Gateway</span><span class="ptag">NFC</span><span class="ptag">REST API</span>
           </div>
@@ -448,8 +469,8 @@
             <span class="ptag">RFID Middleware</span>
             <span class="ptag year">2026 · PT Kamar Teknologi</span>
           </div>
-          <h3>RFID Middleware — Impinj R700</h3>
-          <p>Sistem integrasi RFID multi-reader berbasis MQTT &amp; middleware untuk <b>Impinj R700</b>, di-deploy untuk customer di <b>Bandara Soekarno-Hatta</b>.<span class="more-dots">…</span></p>
+          <h3><span class="i-id">RFID Middleware — Impinj R700</span><span class="i-en">RFID Middleware — Impinj R700</span></h3>
+          <p><span class="i-id">Sistem integrasi RFID multi-reader berbasis MQTT &amp; middleware untuk <b>Impinj R700</b>, di-deploy untuk customer di <b>Bandara Soekarno-Hatta</b>.</span><span class="i-en">Multi-reader RFID integration system built on MQTT &amp; middleware for the <b>Impinj R700</b>, deployed for a customer at <b>Soekarno-Hatta International Airport</b>.</span><span class="more-dots">…</span></p>
           <div class="proj-tags">
             <span class="ptag">Impinj R700</span><span class="ptag">MQTT</span><span class="ptag">Middleware</span><span class="ptag">JSON / API</span><span class="ptag">Redis</span><span class="ptag">Laravel / Python</span>
           </div>
@@ -478,7 +499,7 @@
             <span class="ptag">Aftersales System</span>
             <span class="ptag year">2024 — 2025 · PT Wahana Datarindo Sempurna</span>
           </div>
-          <h3>G-Service — Aftersales Management System</h3>
+          <h3>G-Service — <span class="i-id">Sistem Manajemen Aftersales</span><span class="i-en">Aftersales Management System</span></h3>
           <p>Sistem aftersales end-to-end pengganti Excel — kapasitas naik dari <b>4–5 menjadi 15–30 unit/hari</b>, diapresiasi owner &amp; direksi.<span class="more-dots">…</span></p>
           <div class="proj-tags">
             <span class="ptag">Laravel</span><span class="ptag">MySQL</span><span class="ptag">RMA</span><span class="ptag">Warranty</span><span class="ptag">Process Automation</span>
@@ -505,7 +526,7 @@
 
     <div class="grp-label rv" style="margin-top:64px">
       <span class="dot"></span>
-      <span class="txt">Freelance &amp; Collaborative Projects</span>
+      <span class="txt"><span class="i-id">Freelance &amp; Collaborative Projects</span><span class="i-en">Freelance &amp; Collaborative Projects</span></span>
       <span class="ln"></span>
     </div>
 
@@ -544,8 +565,8 @@
 <section class="sec" id="ai">
   <div class="wrap">
     <div class="shead rv">
-      <div class="eyebrow"><span class="num">05</span> Personal Lab</div>
-      <h2>Personal Engineering Lab<span>infrastruktur, keamanan &amp; otomasi.</span></h2>
+      <div class="eyebrow"><span class="num">05</span> <span class="i-id">Lab Pribadi</span><span class="i-en">Personal Lab</span></div>
+      <h2>Personal Engineering Lab<span class="i-id">infrastruktur, keamanan &amp; otomasi.</span><span class="i-en">infrastructure, security &amp; automation.</span></h2>
       <p>Lab pribadi di server Linux sendiri — terpisah dari proyek komersial: security monitoring, deployment, dan otomasi, dijalankan dengan disiplin operasional yang sama.</p>
     </div>
 
@@ -584,8 +605,8 @@
 <section class="sec" id="credentials">
   <div class="wrap">
     <div class="shead rv">
-      <div class="eyebrow"><span class="num">06</span> Sertifikat &amp; Pelatihan</div>
-      <h2>Sertifikasi Profesional<span>IT, Jaringan &amp; Keamanan Siber.</span></h2>
+      <div class="eyebrow"><span class="num">06</span> <span class="i-id">Sertifikat &amp; Pelatihan</span><span class="i-en">Certificates &amp; Trainings</span></div>
+      <h2><span class="i-id">Sertifikasi Profesional</span><span class="i-en">Professional Certifications</span><span>IT, Jaringan &amp; Keamanan Siber.</span></h2>
       <p>Kredensial teknis yang mendukung pengalaman di bidang pengembangan web, database, keamanan siber, dan integrasi sistem.</p>
     </div>
 
@@ -703,9 +724,9 @@
 <section class="sec-sm" id="contact">
   <div class="wrap">
     <div class="contact rv">
-      <div class="eyebrow" style="justify-content:center"><span class="num">07</span> Mari Bicara</div>
-      <h2>Let's Build Something<br>That <em>Works.</em></h2>
-      <p>Open to opportunities in <b>Web Development</b> and <b>System Integration</b>. Focused on building business applications, backend systems, REST API integrations, and reliable production environments.</p>
+      <div class="eyebrow" style="justify-content:center"><span class="num">07</span> <span class="i-id">Mari Bicara</span><span class="i-en">Let's Talk</span></div>
+      <h2><span class="i-id">Mari Bangun Sesuatu<br>Yang <em>Berfungsi.</em></span><span class="i-en">Let's Build Something<br>That <em>Works.</em></span></h2>
+      <p><span class="i-id">Terbuka untuk peluang di <b>Web Development</b> dan <b>System Integration</b>. Fokus pada pengembangan aplikasi bisnis, backend systems, integrasi REST API, dan lingkungan produksi yang andal.</span><span class="i-en">Open to opportunities in <b>Web Development</b> and <b>System Integration</b>. Focused on building business applications, backend systems, REST API integrations, and reliable production environments.</span></p>
       <div class="open-to-chips" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px">
         <span class="ptag">Laravel / PHP Developer</span>
         <span class="ptag">Full-Stack Developer</span>
@@ -715,10 +736,10 @@
 
       <div class="contact-actions">
         <a href="https://wa.me/6287801177413" class="btn btn-solid" target="_blank" rel="noopener">
-          Mulai Diskusi
+          <span class="i-id">Mulai Diskusi</span><span class="i-en">Start a Conversation</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a href="assets/cv-riva-webdev.pdf" class="btn btn-ghost" download>Unduh CV</a>
+        <a href="assets/cv-riva-webdev.pdf" class="btn btn-ghost" download><span class="i-id">Unduh CV</span><span class="i-en">Download CV</span></a>
       </div>
 
       <div class="contact-links">

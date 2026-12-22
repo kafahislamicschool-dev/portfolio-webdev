@@ -175,3 +175,23 @@
     if(e.key==='Escape' && modal.classList.contains('open')) close();
   });
 })();
+
+
+  /* ---------------- language switcher ---------------- */
+  var langBtns = document.querySelectorAll('.lang-btn');
+  function setLang(lang){
+    document.documentElement.setAttribute('lang', lang);
+    langBtns.forEach(function(b){
+      b.classList.toggle('on', b.getAttribute('data-lang')===lang);
+      b.setAttribute('aria-pressed', b.getAttribute('data-lang')===lang ? 'true' : 'false');
+    });
+    try{ localStorage.setItem('site-lang', lang); }catch(e){}
+  }
+  if(langBtns.length){
+    var saved = null;
+    try{ saved = localStorage.getItem('site-lang'); }catch(e){}
+    if(saved==='en'||saved==='id') setLang(saved);
+    langBtns.forEach(function(b){
+      b.addEventListener('click', function(){ setLang(b.getAttribute('data-lang')); });
+    });
+  }

@@ -948,3 +948,27 @@ html{ scrollbar-color:#b35608 rgba(255,255,255,.06); }
 .pmodal-card{ scrollbar-color:#b35608 rgba(255,255,255,.06); }
 .pmodal-card::-webkit-scrollbar{ width:8px; }
 .pmodal-card::-webkit-scrollbar-thumb{ background:#b35608; border-radius:99px; }
+
+
+/* ============ language switcher ============ */
+.lang-sw{ display:flex; gap:4px; align-items:center; background:rgba(255,255,255,.04); border:1px solid var(--line-d); border-radius:99px; padding:3px; }
+.lang-btn{ display:flex; align-items:center; gap:6px; border:0; background:transparent; color:var(--muted-d); font-family:var(--mono); font-size:11px; font-weight:500; padding:5px 10px; border-radius:99px; cursor:pointer; transition:.18s var(--ease); }
+.lang-btn .fl{ font-size:13px; line-height:1; }
+.lang-btn:hover{ color:var(--txt-d); }
+.lang-btn.on{ background:rgba(255,138,30,.14); color:var(--txt-d); box-shadow:inset 0 0 0 1px rgba(255,138,30,.35); }
+.lang-btn:focus-visible{ outline:2px solid rgba(255,138,30,.6); outline-offset:2px; }
+
+/* bilingual display logic — EN hidden by default, shown when html[lang=en] */
+.i-en{ display:none !important; }
+html[lang="en"] .i-en{ display:revert !important; }
+html[lang="en"] .i-id{ display:none !important; }
+
+/* inline i-id/i-en inside mixed containers need revert for common display types */
+html[lang="en"] span.i-en{ display:inline !important; }
+html[lang="en"] span.i-id{ display:none !important; }
+html[lang="en"] li > span.i-en{ display:list-item !important; }
+html[lang="en"] p.i-en{ display:block !important; }
+@media (max-width:760px){
+  .lang-btn{ padding:4px 8px; }
+  .lang-btn .lc{ display:none; }
+}
