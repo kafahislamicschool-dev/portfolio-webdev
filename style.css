@@ -972,3 +972,8 @@ html[lang="en"] p.i-en{ display:block !important; }
   .lang-btn{ padding:4px 8px; }
   .lang-btn .lc{ display:none; }
 }
+
+
+/* specialization line under hero h1 */
+.spec-line{ font-family:var(--mono); font-size:13px; font-weight:500; letter-spacing:1.6px; text-transform:uppercase; color:var(--lime); margin:14px 0 4px; }
+@media (max-width:640px){ .spec-line{ font-size:11px; letter-spacing:1.1px; } }
