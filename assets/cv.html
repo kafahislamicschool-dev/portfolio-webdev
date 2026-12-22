@@ -20,130 +20,122 @@
   --ink:#141414;
   --gray:#6e6e6e;
   --line:#ececec;
-  --page-w:210mm;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-print-color-adjust:exact;print-color-adjust:exact;scroll-behavior:smooth}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{font-family:'Geist',sans-serif;color:var(--ink);font-size:15px;line-height:1.6;background:#f2f0ed}
-.page{width:min(var(--page-w),100%);max-width:100%;margin:0 auto;background:#fff;padding:48px 56px;min-height:calc(100vh - 48px);box-shadow:0 2px 24px rgba(0,0,0,.06)}
-@media (min-width:900px){ body{padding:24px} .page{min-height:calc(100vh - 48px)} }
+.page{width:min(210mm,100%);margin:0 auto;background:#fff;padding:48px 56px;box-shadow:0 2px 24px rgba(0,0,0,.06)}
 
 /* ===== header ===== */
-.head{padding-bottom:20px;border-bottom:2px solid var(--ink)}
-.head h1{font-size:clamp(30px,5vw,44px);font-weight:900;letter-spacing:-1px;line-height:1.05}
+.head{padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.head h1{font-size:clamp(30px,5vw,42px);font-weight:900;letter-spacing:-1px;line-height:1.05}
 .head h1 em{font-style:normal;color:var(--accent-ink)}
-.role{font-family:'GeistMono';font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gray);margin-top:10px}
-.head-contact{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:#555}
+.role{font-family:'GeistMono';font-size:12px;font-weight:500;letter-spacing:3px;text-transform:uppercase;color:var(--ink);margin-top:8px}
+.role-sub{font-family:'GeistMono';font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent-ink);margin-top:4px}
+.head-contact{margin-top:12px;display:flex;flex-wrap:wrap;gap:5px 20px;font-size:12.5px;color:#555}
 .head-contact b{color:var(--ink);font-weight:600}
 .head-contact a{color:#555;text-decoration:none}
 
 /* ===== section ===== */
-.sec{margin-top:34px}
-.sec-h{display:flex;align-items:center;gap:12px;margin-bottom:14px}
-.sec-h .lbl{font-family:'GeistMono';font-size:11px;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;white-space:nowrap}
+.sec{margin-top:22px}
+.sec-h{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.sec-h .lbl{font-family:'GeistMono';font-size:10.5px;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;white-space:nowrap}
 .sec-h .ln{flex:1;height:1px;background:var(--line)}
-.sec-h .num{font-family:'GeistMono';font-size:11px;color:var(--accent-ink)}
-
-/* ===== summary ===== */
-.summary{font-size:15px;color:#3d3d3d}
+.sec-h .num{font-family:'GeistMono';font-size:10.5px;color:var(--accent-ink)}
+.summary{font-size:13.5px;color:#3d3d3d}
 
 /* ===== experience ===== */
-.xp{margin-bottom:26px}
+.xp{margin-bottom:15px}
 .xp:last-child{margin-bottom:0}
-.xp .when{font-family:'GeistMono';font-size:11px;color:var(--accent-ink);letter-spacing:.5px}
-.xp h3{font-size:18px;font-weight:700;letter-spacing:-.2px;margin-top:4px}
-.xp .co{font-size:13.5px;color:var(--gray);margin:3px 0 9px}
+.xp .when{font-family:'GeistMono';font-size:10.5px;color:var(--accent-ink);letter-spacing:.4px}
+.xp h3{font-size:15.5px;font-weight:700;letter-spacing:-.2px;margin-top:2px}
+.xp .co{font-size:12.5px;color:var(--gray);margin:1px 0 6px}
 .xp ul{margin:0;list-style:none}
-.xp li{position:relative;padding-left:18px;margin-bottom:6px;font-size:14px;color:#333}
-.xp li::before{content:'';position:absolute;left:2px;top:9px;width:5px;height:5px;border-radius:99px;background:var(--accent)}
+.xp li{position:relative;padding-left:16px;margin-bottom:3px;font-size:12.5px;color:#333}
+.xp li::before{content:'';position:absolute;left:2px;top:7px;width:4.5px;height:4.5px;border-radius:99px;background:var(--accent)}
 
-/* desktop: two-column feel — dates left */
 @media (min-width:900px){
-  .xp{display:grid;grid-template-columns:32mm 1fr;gap:0 10mm}
-  .xp .when{padding-top:4px}
+  .xp{display:grid;grid-template-columns:34mm 1fr;gap:0 10mm}
+  .xp .when{padding-top:3px}
 }
 
 /* ===== skills ===== */
-.skills{display:grid;grid-template-columns:1fr;gap:8px}
-@media (min-width:640px){ .skills{grid-template-columns:1fr 1fr;gap:8px 24px} }
-.skill{display:grid;grid-template-columns:96px 1fr;gap:10px;font-size:14px}
-.skill .k{font-family:'GeistMono';font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--gray);padding-top:3px}
+.skills{display:grid;grid-template-columns:1fr;gap:5px}
+@media (min-width:640px){ .skills{grid-template-columns:1fr 1fr;gap:5px 24px} }
+.skill{display:grid;grid-template-columns:150px 1fr;gap:10px;font-size:12.5px}
+.skill .k{font-family:'GeistMono';font-size:9.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gray);padding-top:2px}
 .skill .v{color:#333}
 
-/* ===== two-col bottom ===== */
-.duo{display:grid;grid-template-columns:1fr;gap:22px}
-@media (min-width:640px){ .duo{grid-template-columns:1fr 1fr;gap:22px 32px} }
-
-/* ===== certs & edu ===== */
-.cert{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;border-bottom:1px solid var(--line);padding:7px 0}
+/* ===== duo ===== */
+.duo{display:grid;grid-template-columns:1fr;gap:18px}
+@media (min-width:640px){ .duo{grid-template-columns:1fr 1.35fr;gap:18px 28px} }
+.edu{margin-bottom:10px;font-size:13.5px}
+.edu b{font-weight:700}
+.edu .s{color:var(--gray);font-size:12px}
+.edu .langs{margin-top:8px;font-size:12.5px}
+.edu .langs b{font-weight:600}
+.cert{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;border-bottom:1px solid var(--line);padding:4.5px 0}
 .cert .t{font-weight:600}
-.cert .s{color:var(--gray);font-size:12px}
-.cert .y{font-family:'GeistMono';font-size:11px;color:var(--gray);white-space:nowrap;padding-top:2px}
-.edu{margin-bottom:10px;font-size:14px}
-.edu b{font-weight:600}
-.edu .s{color:var(--gray);font-size:12.5px}
+.cert .s{color:var(--gray);font-size:11.5px}
+.cert .y{font-family:'GeistMono';font-size:10px;color:var(--gray);white-space:nowrap;padding-top:2px}
 
-/* ===== open to ===== */
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-family:'GeistMono';font-size:11px;color:var(--accent-ink);background:var(--accent-soft);border-radius:99px;padding:6px 14px;font-weight:500}
-
-/* ===== footer + QR ===== */
-.foot{margin-top:40px}
+/* ===== footer QR ===== */
+.foot{margin-top:26px}
 .foot-card{display:flex;align-items:center;gap:18px;background:var(--ink);border-radius:14px;padding:16px 20px}
 .foot-card img{width:26mm;height:26mm;max-width:96px;max-height:96px;border-radius:10px;background:#fff;padding:4px;flex-shrink:0}
-.foot-card .txt{color:#cfcfcf;font-size:13px;line-height:1.65}
+.foot-card .txt{color:#cfcfcf;font-size:12.5px;line-height:1.6}
 .foot-card .txt b{color:#fff;font-size:15px;display:block;margin-bottom:3px}
 .foot-card .txt .mono{font-family:'GeistMono';font-size:11px;color:var(--accent);letter-spacing:.5px;margin-top:4px}
 
 /* ===== mobile ===== */
 @media (max-width:640px){
   body{font-size:14px;background:#fff}
-  .page{padding:28px 20px 32px;box-shadow:none;min-height:100vh}
-  .head{padding-bottom:10px}
+  .page{padding:28px 20px 32px;box-shadow:none}
   .head-contact{flex-direction:column;gap:4px}
-  .sec{margin-top:26px}
-  .xp{margin-bottom:22px}
-  .xp h3{font-size:16.5px}
-  .xp li{font-size:13.5px;margin-bottom:5px}
-  .xp .co{margin-bottom:7px}
-  .skill{grid-template-columns:84px 1fr;gap:8px;font-size:13.5px}
-  .foot-card{flex-direction:row;padding:14px 16px}
-  .foot-card img{width:72px;height:72px}
+  .sec{margin-top:24px}
+  .xp h3{font-size:15px}
+  .xp li{font-size:13px;margin-bottom:4px}
+  .skill{grid-template-columns:120px 1fr;font-size:13px}
+  .foot-card{padding:14px 16px}
+  .foot-card img{width:76px;height:76px}
 }
+
+/* ===== print (A4 one page) ===== */
 @page{size:A4;margin:0}
 @media print{
-  body{background:#fff;font-size:9.6px;line-height:1.42}
-  .page{width:auto;max-width:none;padding:10mm 13mm 8mm;box-shadow:none;min-height:auto}
-  .head h1{font-size:27px}
-  .role{font-size:8px;margin-top:5px}
-  .head-contact{margin-top:9px;font-size:9px;gap:4px 16px;flex-direction:row !important}
-  .head-contact a{color:#555}
-  .sec{margin-top:8px}
-  .sec-h{margin-bottom:5px;gap:10px}
-  .sec-h .lbl,.sec-h .num{font-size:7.5px}
-  .summary{font-size:9.3px}
-  .xp{display:grid !important;grid-template-columns:27mm 1fr !important;gap:0 7mm !important;margin-bottom:4px}
-  .xp .when{font-size:7.5px;padding-top:2px;color:var(--gray)}
-  .xp h3{font-size:10.2px;margin-top:1px}
-  .xp .co{font-size:8.5px;margin:1px 0 2px}
-  .xp li{font-size:8.9px;margin-bottom:1px;padding-left:10px}
-  .xp li::before{width:3.5px;height:3.5px;top:5.5px;left:0}
-  .skills{grid-template-columns:1fr 1fr !important;gap:3px 12mm !important}
-  .skill{grid-template-columns:72px 1fr !important;font-size:8.9px}
-  .skill .k{font-size:7px;padding-top:2px}
-  .duo{grid-template-columns:1fr 1fr !important;gap:0 12mm !important}
-  .cert{font-size:8.9px;padding:2px 0}
-  .cert .s{font-size:8.3px}
-  .cert .y{font-size:7.5px}
-  .edu{font-size:9px;margin-bottom:4px}
-  .edu .s{font-size:8.3px}
-  .chip{font-size:7.5px;padding:3.5px 10px}
-  .foot{margin-top:8px}
-  .foot-card{border-radius:10px;padding:7px 11px;gap:11px}
-  .foot-card img{width:17mm;height:17mm;border-radius:6px}
-  .foot-card .txt{font-size:8px;line-height:1.55}
-  .foot-card .txt b{font-size:9.5px;margin-bottom:1px}
-  .foot-card .txt .mono{font-size:7.5px}
+  body{background:#fff;font-size:9.4px;line-height:1.4}
+  .page{width:auto;padding:10mm 13mm 8mm;box-shadow:none}
+  .head{padding-bottom:9px}
+  .head h1{font-size:25px}
+  .role{font-size:8.5px;margin-top:4px}
+  .role-sub{font-size:7.5px;margin-top:2px}
+  .head-contact{margin-top:7px;font-size:8.6px;gap:3px 14px}
+  .sec{margin-top:7.5px}
+  .sec-h{margin-bottom:4.5px;gap:9px}
+  .sec-h .lbl,.sec-h .num{font-size:7.4px}
+  .summary{font-size:8.9px}
+  .xp{display:grid !important;grid-template-columns:26mm 1fr !important;gap:0 6mm !important;margin-bottom:3.6px}
+  .xp .when{font-size:7.4px;padding-top:1px;color:var(--accent-ink)}
+  .xp h3{font-size:9.6px;margin-top:0}
+  .xp .co{font-size:8.2px;margin:0 0 1.5px}
+  .xp li{font-size:8.5px;margin-bottom:.8px;padding-left:9px}
+  .xp li::before{width:3px;height:3px;top:5px;left:0}
+  .skills{grid-template-columns:1fr 1fr !important;gap:2.5px 10mm !important}
+  .skill{grid-template-columns:64px 1fr !important;font-size:8.3px;gap:7px}
+  .skill .k{font-size:6.8px;padding-top:1px}
+  .duo{grid-template-columns:1fr 1.3fr !important;gap:0 10mm !important}
+  .edu{font-size:8.6px;margin-bottom:3px}
+  .edu .s{font-size:8px}
+  .edu .langs{font-size:8.3px;margin-top:4px}
+  .cert{font-size:8.3px;padding:1.6px 0}
+  .cert .s{font-size:7.6px}
+  .cert .y{font-size:7.2px}
+  .foot{margin-top:7px}
+  .foot-card{border-radius:9px;padding:7px 11px;gap:11px}
+  .foot-card img{width:16mm;height:16mm;border-radius:6px;padding:2px}
+  .foot-card .txt{font-size:7.6px;line-height:1.5}
+  .foot-card .txt b{font-size:9px;margin-bottom:1px}
+  .foot-card .txt .mono{font-size:7.4px}
 }
 </style>
 </head>
@@ -153,7 +145,8 @@ body{font-family:'Geist',sans-serif;color:var(--ink);font-size:15px;line-height:
   <!-- HEADER -->
   <div class="head">
     <h1>Riva Imanudin<em>.</em></h1>
-    <div class="role">IT Engineer · Infrastructure, System Integration &amp; Application Development</div>
+    <div class="role">Web Developer</div>
+    <div class="role-sub">IoT · UHF RFID · System Integration</div>
     <div class="head-contact">
       <span><b>0878-0117-7413</b></span>
       <span><a href="mailto:rifaimanudin@gmail.com">rifaimanudin@gmail.com</a></span>
@@ -162,26 +155,26 @@ body{font-family:'Geist',sans-serif;color:var(--ink);font-size:15px;line-height:
     </div>
   </div>
 
-  <!-- 01 PROFIL -->
+  <!-- PROFIL -->
   <div class="sec">
     <div class="sec-h"><span class="lbl">Profil</span><span class="ln"></span><span class="num">01</span></div>
-    <p class="summary">IT Engineer dengan pengalaman di bidang IT Infrastructure, System Integration, dan Application Development. Berpengalaman mengembangkan aplikasi berbasis Laravel/PHP, mengintegrasikan perangkat RFID/Auto-ID melalui MQTT dan REST API, serta mengelola server Linux dan layanan produksi. Terbiasa menangani implementasi teknologi, troubleshooting, hingga pemeliharaan sistem untuk mendukung kebutuhan operasional bisnis.</p>
+    <p class="summary">Web Developer dengan pengalaman dalam pengembangan aplikasi berbasis Laravel/PHP serta integrasi sistem IoT dan perangkat UHF RFID. Berpengalaman membangun aplikasi bisnis, mengembangkan middleware, dan mengintegrasikan perangkat RFID seperti Impinj R700 dan Chainway melalui MQTT dan REST API. Memiliki pemahaman end-to-end mulai dari komunikasi perangkat, pemrosesan data, backend, database, hingga implementasi aplikasi dan deployment server Linux.</p>
   </div>
 
-  <!-- 02 PENGALAMAN -->
+  <!-- PENGALAMAN -->
   <div class="sec">
     <div class="sec-h"><span class="lbl">Pengalaman Kerja</span><span class="ln"></span><span class="num">02</span></div>
 
     <div class="xp">
-      <div class="when">2026 — Sekarang</div>
+      <div class="when">Feb 2026 — Sekarang</div>
       <div>
         <h3>Lead Full-Stack Developer</h3>
-        <div class="co">Kaffah Islamic School</div>
+        <div class="co">Kaffah Islamic School · Contract / Project-Based</div>
         <ul>
-          <li>Mengembangkan ekosistem aplikasi sekolah terintegrasi, meliputi sistem administrasi dan keuangan (TU), e-Raport, SPMB, POS kantin, koperasi, dan manajemen aset.</li>
-          <li>Merancang database, backend, business logic, dan integrasi antar sistem.</li>
-          <li>Mengintegrasikan payment gateway dan perangkat NFC untuk transaksi digital kantin.</li>
-          <li>Mengelola server Linux, deployment, monitoring, backup, dan troubleshooting sistem produksi.</li>
+          <li>Mengembangkan ekosistem aplikasi sekolah terintegrasi, mencakup sistem administrasi dan keuangan (TU), e-Raport, SPMB, POS kantin, koperasi, dan manajemen aset.</li>
+          <li>Merancang database, backend, business logic, serta integrasi antar aplikasi.</li>
+          <li>Mengimplementasikan payment gateway dan integrasi perangkat NFC untuk transaksi digital.</li>
+          <li>Mengelola server Linux, deployment, backup, monitoring, dan troubleshooting aplikasi produksi.</li>
         </ul>
       </div>
     </div>
@@ -190,7 +183,7 @@ body{font-family:'Geist',sans-serif;color:var(--ink);font-size:15px;line-height:
       <div class="when">2026 — Sekarang</div>
       <div>
         <h3>Freelance Software Developer</h3>
-        <div class="co">Kamar Teknologi Indonesia · Project-Based</div>
+        <div class="co">PT Kamar Teknologi Indonesia · Project-Based</div>
         <ul>
           <li>Mengembangkan aplikasi web berbasis Laravel/PHP sesuai kebutuhan proyek.</li>
           <li>Menangani backend, database, business logic, dan workflow aplikasi.</li>
@@ -205,9 +198,9 @@ body{font-family:'Geist',sans-serif;color:var(--ink);font-size:15px;line-height:
         <h3>IT Engineer</h3>
         <div class="co">PT Global Trend Asia</div>
         <ul>
-          <li>Melakukan implementasi solusi Auto-ID dan RFID, mulai dari survei kebutuhan, konfigurasi perangkat, hingga deployment.</li>
-          <li>Mengintegrasikan Impinj R700 dan Chainway dengan middleware serta aplikasi client.</li>
-          <li>Mengembangkan middleware untuk normalisasi data multi-reader melalui MQTT menjadi payload JSON yang dapat dikonsumsi aplikasi melalui REST API.</li>
+          <li>Melaksanakan implementasi solusi RFID/Auto-ID, mulai dari survei kebutuhan, konfigurasi perangkat, hingga deployment.</li>
+          <li>Mengintegrasikan perangkat Impinj R700 dan Chainway dengan middleware serta aplikasi client.</li>
+          <li>Mengembangkan middleware untuk memproses data multi-reader melalui MQTT dan mendistribusikannya dalam format JSON melalui REST API.</li>
           <li>Mengembangkan aplikasi demo RFID untuk technical demonstration dan Proof of Concept (POC).</li>
           <li>Menangani troubleshooting L2/L3 pada perangkat RFID, jaringan, middleware, dan integrasi sistem.</li>
         </ul>
@@ -221,14 +214,14 @@ body{font-family:'Geist',sans-serif;color:var(--ink);font-size:15px;line-height:
         <div class="co">PT Wahana Datarindo Sempurna</div>
         <ul>
           <li>Mengembangkan aplikasi G-Service berbasis Laravel untuk digitalisasi warranty, repair tracking, dan administrasi after-sales.</li>
-          <li>Mengubah proses manual berbasis Excel menjadi sistem terintegrasi yang mencakup warranty, RMA, quotation, billing, purchase order, dan delivery note.</li>
+          <li>Mengintegrasikan workflow warranty, RMA, quotation, billing, purchase order, dan delivery note.</li>
           <li>Melakukan pemeriksaan unit, validasi garansi, serta koordinasi RMA dengan principal dan service center.</li>
         </ul>
       </div>
     </div>
 
     <div class="xp">
-      <div class="when">Feb — Juli 2024</div>
+      <div class="when">Feb — Jul 2024</div>
       <div>
         <h3>IT Support</h3>
         <div class="co">PT Wahana Datarindo Sempurna</div>
@@ -243,7 +236,7 @@ body{font-family:'Geist',sans-serif;color:var(--ink);font-size:15px;line-height:
       <div class="when">2016 — 2018</div>
       <div>
         <h3>IT Helpdesk</h3>
-        <div class="co">Helpdesk &amp; Network Maintenance</div>
+        <div class="co">Dinas Koperasi</div>
         <ul>
           <li>Menangani helpdesk, pemeliharaan komputer, troubleshooting, serta dukungan jaringan dan infrastruktur IT.</li>
         </ul>
@@ -251,45 +244,48 @@ body{font-family:'Geist',sans-serif;color:var(--ink);font-size:15px;line-height:
     </div>
   </div>
 
-  <!-- 03 KEAHLIAN -->
+  <!-- KEAHLIAN -->
   <div class="sec">
     <div class="sec-h"><span class="lbl">Keahlian</span><span class="ln"></span><span class="num">03</span></div>
     <div class="skills">
-      <div class="skill"><span class="k">Bahasa</span><span class="v">PHP · JavaScript · Python · SQL</span></div>
-      <div class="skill"><span class="k">Framework</span><span class="v">Laravel · Blade</span></div>
+      <div class="skill"><span class="k">Programming</span><span class="v">PHP · JavaScript · Python · SQL</span></div>
+      <div class="skill"><span class="k">Framework &amp; Development</span><span class="v">Laravel · Express.js · Blade</span></div>
       <div class="skill"><span class="k">Database</span><span class="v">MySQL · MariaDB · PostgreSQL · Redis</span></div>
-      <div class="skill"><span class="k">Integration</span><span class="v">REST API · Webhook · MQTT · Payment Gateway · RFID/NFC</span></div>
-      <div class="skill"><span class="k">Server</span><span class="v">Linux (Debian) · Nginx · Git · Backup &amp; Monitoring</span></div>
-      <div class="skill"><span class="k">Lainnya</span><span class="v">Troubleshooting Enterprise Hardware · Dokumentasi Teknis</span></div>
+      <div class="skill"><span class="k">IoT &amp; RFID</span><span class="v">UHF RFID · Impinj R700 · Chainway · NFC</span></div>
+      <div class="skill"><span class="k">System Integration</span><span class="v">MQTT · REST API · Webhook · JSON · Middleware · Payment Gateway</span></div>
+      <div class="skill"><span class="k">Infrastructure</span><span class="v">Linux (Debian) · Nginx · SSH · Server Deployment · Backup &amp; Monitoring</span></div>
+      <div class="skill"><span class="k">Security</span><span class="v">Fail2ban · nftables · Server Security Monitoring</span></div>
+      <div class="skill"><span class="k">Technical</span><span class="v">Troubleshooting · System Integration · Technical Documentation</span></div>
     </div>
   </div>
 
-  <!-- 04 PENDIDIKAN & SERTIFIKASI -->
+  <!-- PENDIDIKAN & SERTIFIKASI -->
   <div class="sec">
     <div class="sec-h"><span class="lbl">Pendidikan &amp; Sertifikasi</span><span class="ln"></span><span class="num">04</span></div>
     <div class="duo">
       <div>
-        <div class="edu"><b>Universitas Terbuka</b><div class="s">2024 — 2025 · IPK 3.06</div></div>
-        <div class="edu"><b>Bahasa</b><div class="s">Indonesia (Native) · Inggris (Pasif)</div></div>
+        <div class="edu"><b>Universitas Terbuka</b><div class="s">S1 Sistem Informasi Manajemen</div></div>
+        <div class="edu langs"><b>Bahasa:</b> Indonesia (Native) · Inggris (Pasif)</div>
       </div>
       <div>
+        <div class="edu"><b>Sertifikasi &amp; Pelatihan</b></div>
         <div class="cert"><div><div class="t">Relational Database (V8)</div><div class="s">freeCodeCamp</div></div><span class="y">2026</span></div>
         <div class="cert"><div><div class="t">Responsive Web Design</div><div class="s">freeCodeCamp</div></div><span class="y">2026</span></div>
-        <div class="cert"><div><div class="t">Offensive Security &amp; Traffic Analysis</div><div class="s">Hack The Box · Top 5%</div></div><span class="y">2023</span></div>
+        <div class="cert"><div><div class="t">Offensive Security &amp; Traffic Analysis</div><div class="s">Hack The Box</div></div><span class="y">2023</span></div>
         <div class="cert"><div><div class="t">Network Security Associate (NSE 1–3)</div><div class="s">Fortinet</div></div><span class="y">2023</span></div>
         <div class="cert"><div><div class="t">Mobility &amp; Scanning Accreditation</div><div class="s">Honeywell</div></div><span class="y">2024</span></div>
       </div>
     </div>
   </div>
 
-  <!-- FOOTER + QR -->
-  <div class="foot">
+  <!-- PORTFOLIO & QR -->
+  <div class="sec">
+    <div class="sec-h"><span class="lbl">Portfolio &amp; Technical Projects</span><span class="ln"></span><span class="num">05</span></div>
     <div class="foot-card">
       <img src="qr.png" alt="QR portofolio">
       <div class="txt">
-        <b>Portofolio &amp; Studi Kasus Lengkap</b>
-        Scan untuk melihat proyek, arsitektur sistem, dan riwayat kerja detail —
-        termasuk demo live dan dokumentasi implementasi.
+        <b>Portfolio &amp; Studi Kasus Lengkap</b>
+        Dokumentasi proyek, arsitektur sistem, integrasi RFID, aplikasi web, dan implementasi teknis.
         <div class="mono">rivaimanudin-dev.vercel.app</div>
       </div>
     </div>
